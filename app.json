@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "WebServiceContacts",
+    "slug": "web-service-contacts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {"package": "com.comp3074.webservicecontacts"}
+  }
+}
